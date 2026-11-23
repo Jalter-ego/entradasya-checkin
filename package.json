@@ -4,6 +4,7 @@
   "private": true,
   "description": "EntradasYa - servicio checkin: validación de QR, ingreso único y conteo por evento (P6)",
   "type": "module",
+  "packageManager": "pnpm@12.11.2",
   "engines": {
     "node": ">=22.11"
   },
