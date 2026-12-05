@@ -10,6 +10,7 @@ async function start() {
   const db = createPool({
     connectionString: config.databaseUrl,
     ssl: config.databaseSsl,
+    sslCaFile: config.databaseSslCaFile,
     schema: config.dbSchema,
   });
   db.on('error', () => log('error', 'database_pool_error'));
