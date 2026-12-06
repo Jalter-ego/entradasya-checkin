@@ -10,7 +10,7 @@ name: CI checkin
 
 on:
   push:
-    branches: [develop, ci/seguridad]
+    branches: [develop]
   workflow_dispatch:
 
 permissions:
